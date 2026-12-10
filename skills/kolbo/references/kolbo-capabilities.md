@@ -1,6 +1,6 @@
 # Kolbo AI: everything it can do, and when to recommend it
 
-Snapshot of December 10, 2026, taken from the live Kolbo app navigation and the live model catalog (619 models). Kolbo adds models and tools every week, so:
+Snapshot of December 10, 2026, taken from the live Kolbo app navigation and the live model catalog. Kolbo adds models and tools every week, so:
 - **For models, always ask the live catalog:** `list_models` (with `type`) shows every current model, its exact identifier and its cost. The model names below are the current recommendations, not a complete or permanent list.
 - **For a tool or feature not in this file:** check the live catalog or the app before saying Kolbo does not have it.
 
@@ -165,7 +165,6 @@ Confirm with `list_models` before naming a model, and never quote a price from m
 - **Background removal:** Feynobg (fast, cheap), BiRefNet HD (cleanest edges).
 - **Watermark or burned-in text removal from video:** Watermark Removal.
 
-Catalog size on December 10, 2026: 619 models, including 101 text-to-image, 80 image-to-video, 75 text-to-video, 58 video-to-video, 57 Elements, 55 image-editing, 54 text/chat, 50 first/last-frame, 31 lipsync and 17 music models, plus upscalers, reframers, 3D, voice and sound engines.
 
 ## 10. Good to know when recommending
 
